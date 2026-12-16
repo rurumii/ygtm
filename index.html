@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>YGTM — Yurii Veremchuk</title>
+    <meta name="description" content="Win the inbox. Win the customer. Yurii Veremchuk helps founders turn LinkedIn conversations and emails into pipeline." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ygtm.io/" />
+    <meta property="og:title" content="YGTM — Yurii Veremchuk" />
+    <meta property="og:description" content="Win the inbox. Win the customer. This is Your Go-To-Market." />
+    <meta property="og:image" content="https://ygtm.io/assets/ygtm-wordmark.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#ffffff" />
+    <script>
+      try {
+        var t = localStorage.getItem('theme') === 'dark' ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+        if (t === 'dark') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#232220');
+      } catch (e) {
+        document.documentElement.dataset.theme = 'light';
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Public+Sans:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://ygtm.io/#person",
+            "name": "Yurii Veremchuk",
+            "url": "https://ygtm.io/",
+            "image": "https://ygtm.io/assets/portrait.png",
+            "description": "Helps founders and creators turn LinkedIn conversations and cold emails into pipeline.",
+            "sameAs": ["https://www.linkedin.com/in/yuriiveremchuk"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://ygtm.io/#website",
+            "name": "YGTM",
+            "url": "https://ygtm.io/",
+            "publisher": { "@id": "https://ygtm.io/#person" }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
